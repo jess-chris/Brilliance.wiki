@@ -2,3 +2,14 @@
  * Users can create an account.
  * Users can log in if they already have an account.
  * Users can log out of their account.
+
+# Tracks
+ * Logged in users can view tracks that other users have added.
+ * Logged in users can upload tracks, and edit previously uploaded tracks.
+ * Logged in users can delete tracks they have previously uploaded.
+
+# Annotations
+ * Logged in users can view annotations on tracks left by other users.
+ * Logged in users can add annotations to uploaded tracks.
+ * Logged in users can edit annotations they have previously added.
+ * Logged in users can delete annotations they have previously added.
