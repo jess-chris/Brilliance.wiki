@@ -99,3 +99,37 @@
 
 
 ***
+
+##Viewing Comments:
+As a logged in user, I want to be able to see the other comments listed by myself and other users.
+    When I'm on the /:tracksId page:
+
+    * I can see the annotation comments appear when an lyric annotation is clicked on.
+    * I can see the comments about the track at the bottom of the page
+        - So I know what others think about my comments or the track
+
+##Creating Comments:
+As a logged in user, I want to be able to comment on the tracks lyrics and the track overall.  I also want to be able to comment on the annotations of myself and others to the right of the highlighted lyric.
+
+    When I'm on the /:tracksId page:
+
+        *I want to be able to click a cancel button to make the field disappear if I decide not to comment
+        *Once I comment, I want it to list my user_name at the top
+            -So others know that it was myself that commented
+        *Once I comment, I want another commenting box to appear below it to allow another comment.
+
+##Updating Comments:
+As a logged in user I want to be able to edit my comments.
+
+    When I'm on the /:tracksId page:
+        *I can only see an update button on the comments that I have made
+            -So that I am unable to change others comments
+        *I want to be able to cancel my edit before I submit it
+
+##Deleting Comments:
+As a logged in user I want to be able to delete my comments.
+
+    When I'm on the /:tracksId page:
+        *I can only see a delete button on the comments that I have made
+            -So that I am unable to change others comments
+        *I want to be able to cancel my delete before I submit it
