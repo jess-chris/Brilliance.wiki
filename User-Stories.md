@@ -73,27 +73,27 @@
 ### Voting System
 
 ## Create
-> As a logged in user, I want to be able to upvote any comment or annotation, including my own comments or annotations. 
+* As a logged in user, I want to be able to upvote any comment or annotation, including my own comments or annotations. 
  * I want to only be able to upvote any comment or annotation once, through clicking an upvote icon.
    - So that I may share my agreement or praise for other's opinions/interpretations.
 
-> As a logged in user, I want to be able to downvote any comment or annotation, including my own comments or annotations.
+* As a logged in user, I want to be able to downvote any comment or annotation, including my own comments or annotations.
  * I want to only be able to downvote any comment or annotation once, through clicking a downvote icon.
    - So that I may share my state of disagreement or dislike with other's opinions/interpretations.
 
 ## View
-> As a logged in user, I want to be able to view the upvote-to-downvote ratio on any comment or annotation. 
+* As a logged in user, I want to be able to view the upvote-to-downvote ratio on any comment or annotation. 
  * If I have upvoted or downvoted a comment or annotation, I should be able to see that I have upvoted or downvoted a comment or annotation 
    through unique color elements on the upvote/downvote.
    - So that I can see if I have already indicated my state of agreeance.
 
 ## Delete
-> As a logged in user, I want to be able to remove my upvotes or downvotes.
+* As a logged in user, I want to be able to remove my upvotes or downvotes.
  * I will be able to click the upvote or downvote to remove a vote.
    - So that I can reflect my change of mind easily.
 
 ## Update
-> As a logged in user, I want to be able to change my upvote to a downvote, or vice versa.
+* As a logged in user, I want to be able to change my upvote to a downvote, or vice versa.
  * I will be able to click the upvote button to switch my downvote to an upvote, and vice versa.
    - So that I can reflect my change of mind easily.
 
