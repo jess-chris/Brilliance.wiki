@@ -46,7 +46,7 @@
 
 ## Viewing Annotations:
 >
- ### As a logged in user I want to be able to view the Annotations written by other users, or myself.
+ As a logged in user I want to be able to view the Annotations written by other users, or myself.
  > **when I'm on the /:tracksId page:**
  > * I can see what parts of the lyrics have had annotations added to them.
  > * I can then click on each individual one to see what other users or myself have written.
@@ -55,7 +55,7 @@
 
 ## Editing Annotations:
 >
- ### As a logged in user I want to be able to edit the Annotations that I have left on a specific track.
+ As a logged in user I want to be able to edit the Annotations that I have left on a specific track.
  > **When I'm on the /:tracksId page, and have my annotation selected:**
  > * I can edit any of the information I previously left.
  >   * So in case I change my mind on how I feel about what I wrote.
@@ -63,7 +63,7 @@
 
 ## Deleting Annotations:
 >
- ### As a logged in user I want to be able to delete any annotation I have previously written.
+ As a logged in user I want to be able to delete any annotation I have previously written.
  > **When I'm on the /:tracksId page, and have my annotation selected:**
  > * I can delete any of the annotations I have previously left.
  >   * So I can not have it be viewed anymore if I no longer agree with it.
