@@ -122,7 +122,7 @@
   >   * So others know that it was myself that commented
   >   * Once I comment, I want another commenting box to appear below it to allow another comment.
 
-##Updating Comments:
+## Updating Comments:
 >
  As a logged in user I want to be able to edit my comments.
  >  **When I'm on the /:tracksId page:**
@@ -130,7 +130,7 @@
  >   * So that I am unable to change others comments
  >      * I want to be able to cancel my edit before I submit it
 
-##Deleting Comments:
+## Deleting Comments:
 >
  As a logged in user I want to be able to delete my comments.
  > **When I'm on the /:tracksId page:**
