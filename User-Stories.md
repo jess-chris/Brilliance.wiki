@@ -36,7 +36,7 @@
 
 ## Creating Annotations:
 >
- ## As a logged in user, I want to be able add Annotations to tracks.
+ ### As a logged in user, I want to be able add Annotations to tracks.
  > **When I'm on a tracks page:**
  > * I can write and submit an annotation.
  >   * So I can share what I think those lyrics mean to me.
