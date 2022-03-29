@@ -13,3 +13,9 @@
  * Logged in users can add annotations to uploaded tracks.
  * Logged in users can edit annotations they have previously added.
  * Logged in users can delete annotations they have previously added.
+
+# Comments
+ * Logged in users can add comments on tracks and/or annotations left by other users.
+ * Logged in users can view their own comments or other comments left by other users.
+ * Logged in users can edit their own comments.
+ * Logged in users can delete their own comments.
