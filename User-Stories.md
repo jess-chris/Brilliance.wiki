@@ -3,7 +3,7 @@
  As a logged in user, I want to be able to post new tracks.
   > **When I'm on the /tracks/new page:**
   > * I can write and submit a new track.
-  >   * So that I can ask others for help answering my questions.
+  >   * So that I can add new tracks for others to learn more about the lyrics and artist.
   > * I can write a title for the new track
   >   * So that others can easily find the track
   > * I can provide lyrics and track information such as artist, release date, album, and producers for the new track
