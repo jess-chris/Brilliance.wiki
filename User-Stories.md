@@ -6,6 +6,8 @@
   >   * So that I can add new tracks for others to learn more about the lyrics and artist.
   > * I can write a title for the new track
   >   * So that others can easily find the track
+  > * I can add the album cover to the track information
+  >   * To help others find the track more easily and provide more information about the song/artist/album
   > * I can provide lyrics and track information such as artist, release date, album, and producers for the new track
   >   * So that others can learn the lyrics to the song and learn more about the song meaning, production, and artist
 ## Viewing Tracks
