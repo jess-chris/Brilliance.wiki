@@ -18,17 +18,20 @@
   >   * So that I can read and interact with other users’ tracks.
   > * I can view the track title and artist
   >   * So that I can quickly see what the track is and who the artist is for that track
- As a logged in user, I want to be able to view a specific track and its associated annotations and upvotes
+  >   * The tracks should be organized in a list. Each track should show track title, artist and album cover.
+>
+ As a logged in user, I want to be able to view a specific track and all its specific information such as lyrics, annotations, votes.
   > **When I'm on the /tracks/:id page:**
-  > * I can view the content of the track, as well as the associated annotations and upvotes
+  > * I can view the content of the track, as well as the associated annotations and votes
   >   * So that I can interact with the tracks and add my own thoughts if I want.
+  >   * Lyrics with annotations will be highlighted and clicking on them will render the annotation
 ## Updating Tracks
  As a logged in user, I want to be able to edit my tracks by clicking an Edit button associated with the track anywhere that track appears.
   > **When I'm on the /tracks or /tracks/:id pages:**
   > * I can click "Edit" to make permanent changes to tracks I have posted.
-  >   * So that I can fix any errors I make in the information of a track.
+  >   * So that I can fix any errors I make or provide new information I learn in the information of a track.
 ## Deleting Tracks
- As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the specific track anywhere that track appears.
+ As a logged in user, I want to be able to delete my tracks by clicking a Delete button associated with the specific track anywhere that track appears.
  > **When I'm on the /tracks, /tracks/:id, or /users/:id/tracks pages:**
  > * I can click "Delete" to permanently delete a track I have posted.
  >   * So that if I no longer want the track to be posted it can be removed 
