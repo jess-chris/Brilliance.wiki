@@ -1,83 +1,67 @@
+### Create Tracks
+- As a logged in user, I want to be able to post new tracks.
+  - When I'm on the /tracks/new page:
+    - I can write and submit a new track.
+      - So that I can ask others for help answering my questions.
+    - I can write a title for the new track
+      - So that others can easily find the track
+    - I can provide lyrics and track information such as artist, release date, album, and producers for the new track
+      - So that others can learn the lyrics to the song and learn more about the song meaning, production, and artist
+### Viewing Tracks
+- As a logged in user, I want to be able to view a selection of the most recent tracks.
+- When I'm on the /tracks page:
+  - I can view the ten most recently posted tracks.
+    - So that I can read and interact with other users’ tracks.
+  - I can view the track title and artist
+    - So that I can quickly see what the track is and who the artist is for that track
+- As a logged in user, I want to be able to view a specific track and its associated annotations and upvotes
+  - When I'm on the /tracks/:id page:
+    - I can view the content of the track, as well as the associated annotations and upvotes
+      - So that I can interact with the tracks and add my own thoughts if I want.
+### Updating Tracks
+- As a logged in user, I want to be able to edit my tracks by clicking an Edit button associated with the track anywhere that track appears.
+- When I'm on the /tracks or /tracks/:id pages:
+  - I can click "Edit" to make permanent changes to tracks I have posted.
+    - So that I can fix any errors I make in the information of a track.
+### Deleting Tracks
+- As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the specific track anywhere that track appears.
+- When I'm on the /tracks, /tracks/:id, or /users/:id/tracks pages:
+  - I can click "Delete" to permanently delete a track I have posted.
+    - So that if I no longer want the track to be posted it can be removed 
 
-## Create Tasks:
-> 
- As a logged in user, I want to be able to create new tasks.
-  > **When I'm on the /app page:**
-  > * I can write new tasks.
-  >   * So that I can add new tasks so I can remember what things I have to do
-  > * I can write a title for the new tasks
-  >   * So I can easily see what I have to do
-  > * I can write a description for the new tasks
-  >   * So I can remember the specifics of that task that I have to do
 
-## Viewing Tasks
->
- As a logged in user, I want to be able to view my tasks.
-  > **When I'm on the /app page:**
-  > * I can view all tasks I have to do today.
-  >   * So that I can know what I have to do.
-  > * I can view the task title and details
-  >   * So that I can quickly see what the task is. 
-  >   * With one click a modal pops up with all the details of the task
->
- As a logged in user, I want to be able to view a specific task and all its specific information such as due date, labels, priority level.
-  > **When I'm on the /app/task/:id page:**
-  > * I can view the content of the task, as well as the associated information
-  >   * So that I can see the specifics of the task in a more detailed form
-  >   * from here I can update/delete some of those specifics
->
-## Updating Tasks
- As a logged in user, I want to be able to edit my tasks by clicking an Edit button associated with the task.
-  > **When I'm on the /app or /app/task/:id pages:**
-  > * I can click "Edit" to make permanent changes to tasks I have posted.
-  >   * So that I can fix any errors I make or provide new information in the details of a task.
-  > * I can click a button to mark the task complete and the task will disappear
-  >  * **dynamically, no modal
->
-## Deleting Tasks
- As a logged in user, I want to be able to delete my tasks by clicking a Delete button associated with the specific task.
- > **When I'm on the /app or /app/task/:id pages:**
- > * I can click "Delete" to permanently delete a tasks I have posted.
- > * **dynamically, no modal
- >   * So that if I no longer want the tasks to be posted it can be removed 
 
 
 ***
 
-## Creating Projects:
+## Creating Annotations:
 >
- As a logged in user, I want to be able add projects
- > **When I'm on a /app/new page:**
- > * I can create a new project by clicking a button in the sidebar and a modal will pop up with the form
- >   * So I can categorize all my tasks
- > * I can hit a button to cancel if I've decided to not add a project.
+ ### As a logged in user, I want to be able add Annotations to tracks.
+ > **When I'm on a tracks page:**
+ > * I can write and submit an annotation.
+ >   * So I can share what I think those lyrics mean to me.
+ > * I can hit a button to cancel if I've decided to not add an annotation.
  >   * So I don't have to be forced to reload the page.
 
-
-## Viewing Projects:
+## Viewing Annotations:
 >
- As a logged in user I want to be able to view my projects in the sidebar
- > **when I'm on the /app or /project/:id page:**
- > * I can see what specific tasks need to be done for that project
- > * I can then click on each individual one to see its description
- >   * So I can remember the details of the task 
- > * Whatever I can do on the main page in terms of interacting with the tasks, I can also do here
+ ### As a logged in user I want to be able to view the Annotations written by other users, or myself.
+ > **when I'm on the /:tracksId page:**
+ > * I can see what parts of the lyrics have had annotations added to them.
+ > * I can then click on each individual one to see what other users or myself have written.
+ >   * So I can read what other users are feeling as well.
 
-## Editing Projects:
+## Editing Annotations:
 >
- As a logged in user I want to be able to edit the projects I have created
- > **When I'm on the /app or /project/:id page:**
- > * In the sidebar where the projects are located, hovering a specific project will render a more options button
- > * * Clicking edit project will make a modal with a form to edit the project information
- >   * So I can easily change information in the project when I need to
+ ### As a logged in user I want to be able to edit the Annotations that I have left on a specific track.
+ > **When I'm on the /:tracksId page, and have my annotation selected:**
+ > * I can edit any of the information I previously left.
+ >   * So in case I change my mind on how I feel about what I wrote.
 
-
-## Deleting Projects:
+## Deleting Annotations:
 >
- As a logged in user I want to be able to delete any project I have previously created
- > **When I'm on the /app or /project/:id page, and have my annotation selected:**
- > * I can delete any of the tasks I have 
- >   * So I can not have it be viewed anymore if I don't need to remember that task anymore
-
+ ### As a logged in user I want to be able to delete any annotation I have previously written.
+ > **When I'm on the /:tracksId page, and have my annotation selected:**
+ > * I can delete any of the annotations I have previously left.
+ >   * So I can not have it be viewed anymore if I no longer agree with it.
 ***
-
